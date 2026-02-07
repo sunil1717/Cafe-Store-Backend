@@ -69,7 +69,7 @@ public class QRService {
         qr.setTableNo(tableNo);
         TableQR savedQr=  repo.save(qr);
 
-        String url = "https://chatgpt.com/c/" + savedQr.getId();
+        String url = "https://cafestore-frontend.vercel.app/" + savedQr.getId();
 
         // 1. Generate QR in memory
         byte[] qrImage = generateQRCodeImage(url);
